@@ -1,0 +1,36 @@
+name: masmorra_d10
+description: "Masmorra D10 - Aplicativo de gerenciamento de masmorras, iniciativa e combate para RPG de mesa."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # Estilização e Fontes
+  google_fonts: ^6.1.0
+  
+  # Persistência e Utilitários
+  shared_preferences: ^2.5.3
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+  # Gerador de Ícones Nativos
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+  # Mapeamento de Assets
+  assets:
+    - assets/icons/app_icon.png

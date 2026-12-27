@@ -1,0 +1,20 @@
+========================================
+   MASMORRA D10 - VERSÃO DESKTOP
+========================================
+
+Como executar:
+1. Dê dois cliques em 'MasmorraD10.exe' (ou em 'iniciar_desktop.bat').
+2. O aplicativo abrirá automaticamente em uma janela dedicada de desktop.
+
+Recursos principais:
+- Guias sincronizadas de Combate (iniciativa, rodadas, turnos, moral) e Exploração (ordem de marcha e notas).
+- Contador de Tempo Total compartilhado (padrão: 1 Turno = 10 min, 1 Rodada = 1 min; configurável).
+- Modo Ocultar PV dos Monstros (ícone de olho no topo) para compartilhar a tela com segurança.
+- Presets persistentes de Grupos e Encontros com atualização pela mesa e rolagem automática de dados de vida.
+- Atalhos de teclado: Espaço (Avançar), Seta Esq./Backspace (Voltar), R (Rolar Iniciativa), N (Novo Combatente).
+
+Para levar para outro computador ou pen drive:
+- Copie toda esta pasta ('MasmorraD10_Desktop') contendo o 'MasmorraD10.exe' e a pasta 'web'.
+- Ambos devem permanecer na mesma pasta.
+
+Documentação completa: consulte o arquivo README.md na pasta do projeto.
